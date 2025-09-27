@@ -7,8 +7,8 @@
 </h1>
 
 <h5 align="center">
-  <code><a href="https://www.linkedin.com/in/tasneem-hesham-113256289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn Profile"><img width="22" src="images/linkedin.svg"> LinkedIn</a></code>
-  <code><a href="https://codeforces.com/profile/tasneem2114" title="Codeforces Profile"><img width="22" src="images/codeforces.png"> Codeforces</a></code>
+  <code><a href="https://www.linkedin.com/in/tasneem-hesham-113256289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn Profile"><img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"> LinkedIn</a></code>
+ 
 </h5>
 
 <br>
@@ -29,18 +29,20 @@
 </p>
 
 <hr>
+
 <h2 align="center">🔥 Languages & Tools 🔥</h2>
 <br>
 <p align="center">
-  <code><img title="C++" height="25" src="images/cpp.svg"></code>
-  <code><img title="Python" height="25" src="images/python-original.svg"></code>
-  <code><img title="HTML5" height="25" src="images/html5.svg"></code>
-  <code><img title="CSS" height="25" src="images/css.svg"></code>
-  <code><img title="SQL" height="25" src="images/mysql.svg"></code>
-  <code><img title="OOP" height="25" src="images/problemSolving.png"></code>
-  <code><img title="Data Structures" height="25" src="images/problemSolving.png"></code>
-  <code><img title="Databases" height="25" src="images/mysql.svg"></code>
+  <code><img title="C++" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"></code>
+  <code><img title="Python" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
+  <code><img title="HTML5" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
+  <code><img title="CSS3" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
+  <code><img title="SQL/MySQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></code>
 </p>
+<p align="center">
+  <i><b>Most used languages:</b> C++ > Python > HTML/CSS > SQL</i>
+</p>
+
 <hr>
 
 <h2 align="center">⚡ Stats ⚡</h2>
