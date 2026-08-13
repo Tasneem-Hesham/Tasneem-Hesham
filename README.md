@@ -4,7 +4,7 @@
 
   <h1>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+Tasneem+Hesham!+👋;Data+Analyst+%30+BI+Developer...;Problem+Solver+%30+Continuous+Learner!&center=true&size=28&theme=react&color=61DAFB">
+      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+Tasneem+Hesham!+👋;Data+Analyst+%26+BI+Developer...;Problem+Solver+%26+Continuous+Learner!&center=true&size=28&theme=react&color=61DAFB">
     </a>
   </h1>
 
