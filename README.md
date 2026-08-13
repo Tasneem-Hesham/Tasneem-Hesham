@@ -4,7 +4,7 @@
 
   <h1>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+Tasneem+Hesham!+👋;Data+Analyst+%26+BI+Developer...;Problem+Solver+%26+Continuous+Learner!&center=true&size=28&theme=react&color=61DAFB">
+      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+Tasneem+Hesham!+👋;Data+Analyst+%30+BI+Developer...;Problem+Solver+%30+Continuous+Learner!&center=true&size=28&theme=react&color=61DAFB">
     </a>
   </h1>
 
@@ -67,7 +67,7 @@
 * 🏛️ **National Telecommunication Institute (NTI):** Completed Data Analyst Training (Data Cleaning, Advanced SQL, BI Dashboards).
 * 🤝 **ICPC PSU (Operations Team):** Active Volunteer assisting in organizing competitive programming contests and logistics.
 * 📢 **GDG DevFest:** Event Organizer, contributing to technical event management and participant support.
-* 💖 **Alashan Weladna Initiative:** Core Team Member (200+ Volunteer Hours) supporting community development and leadership.
+* 💖 **For Our Children Initiative:** Core Team Member (200+ Volunteer Hours) supporting community development and leadership.
 * 🏆 **Q-ECPC Contestant:** Participated in the Q-ECPC Programming Contest, solving complex algorithmic challenges under time constraints.
 
 ---
