@@ -1,76 +1,77 @@
-<img align="right" src="https://visitor-badge.laobi.icu/badge?page_id=tasneemhesham.tasneemhesham">
+<div align="center">
 
-<h1 align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;This+is+Tasneem+Hesham....;Nice+to+meet+you!&center=true&size=30">
-  </a>
-</h1>
+  <img align="right" width="120" src="https://visitor-badge.laobi.icu/badge?page_id=tasneemhesham.tasneemhesham&left_color=gray&right_color=blue">
 
-<h5 align="center">
-  <code><a href="https://www.linkedin.com/in/tasneem-hesham-113256289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" title="LinkedIn Profile"><img width="22" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg"> LinkedIn</a></code>
- 
-</h5>
+  <h1>
+    <a href="https://git.io/typing-svg">
+      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+There!+👋;I'm+Tasneem+Hesham...;Data+Analyst+%26+BI+Enthusiast!&center=true&size=30&theme=react">
+    </a>
+  </h1>
+
+  <p>
+    <code><a href="https://www.linkedin.com/in/tasneem-hesham-113256289" target="_blank"><img height="25" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a></code>
+    <code><a href="mailto:thesham177@gmail.com"><img height="25" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a></code>
+  </p>
+
+  <br>
+
+  <p align="center">
+    📊 <b>Data Analyst</b> passionate about turning complex raw data into actionable business insights.<br>
+    🎓 Senior IT & Management Student | Experienced in <b>Data Visualization, BI Dashboards & Data Engineering</b>.<br>
+    🤝 Volunteer & Operations Team Member at <b>ICPC PSU</b> | Problem Solver.
+  </p>
+
+</div>
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+  <!-- Analytics & BI -->
+  <img src="https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
+  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
+  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
+  <br>
+
+  <!-- Databases & SQL -->
+  <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <br>
+
+  <!-- Languages & Frameworks -->
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+
+</div>
+
+---
+
+## 📌 Featured Projects
+
+> إبراز أفضل المشاريع للزوار مباشرة:
+
+| Project | Tech Stack | Highlights |
+| :--- | :--- | :--- |
+| 🛢️ **[FullTank - Analytics System](#)** | `Python` `Pandas` `ML` | Predictive data and analytics project for fuel station operations. |
+| 🛒 **[Walmart Review Analytics Dashboard](#)** | `Power BI` `DAX` `SQL` | Multi-page BI dashboard featuring sentiment analysis and customer feedback trends. |
+| 🚴 **[AdventureWorks Financial Dashboard](#)** | `Excel` `Pivot Tables` `DAX` | Dynamic multi-page dashboard analyzing financial and operational KPI metrics. |
+
+---
+
+## ⚡ GitHub Stats
+
+<div align="center">
+  <img width="48%" src="https://streak-stats.demolab.com/?user=tasneemhesham&theme=react&border=61dafb&hide_border=true" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tasneemhesham&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
+</div>
 
 <br>
-<p align="center">
-  Hi, I'm <b>Tasneem Hesham</b>, Computer Programmer & Problem Solver  
-  <br><br>
-  💻 I love writing code and learning about new technologies  
-  <br>
-  🎓 Studied multiple programming languages: <b>C++, Python, HTML, CSS, SQL</b>  
-  <br>
-  📚 Knowledge in <b>OOP, Data Structures, Databases, and Problem-Solving</b>  
-  <br>
-  🤝 <b>Volunteer</b> at <b>ICPC PSU (Operations Team)</b>  
-  <br>
-  💡 I’m passionate about teamwork, speaking, and time management  
-  <br>
-  📫 How to reach me: <a href="mailto:thesham177@gmail.com">thesham177@gmail.com</a>
-</p>
 
-<hr>
-
-<h2 align="center">🔥 Languages & Tools 🔥</h2>
-<br>
-<p align="center">
-  <code><img title="C++" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg"></code>
-  <code><img title="Python" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg"></code>
-  <code><img title="HTML5" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg"></code>
-  <code><img title="CSS3" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg"></code>
-  <code><img title="SQL/MySQL" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg"></code>
-</p>
-<p align="center">
-  <i><b>Most used languages:</b> C++ > Python > HTML/CSS > SQL</i>
-</p>
-
-<hr>
-
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
-<p align=center>
-  <div align=center>
-    <a href="https://github.com/denvercoder1/github-readme-streak-stats" title="Go to Source">
-      <img align="left" width=390 src="https://streak-stats.demolab.com/?user=tasneemhesham&theme=react&border=61dafb&hide_border=true" alt="tasneemhesham" />
-    </a>
-    <a href="https://github.com/anuraghazra/github-readme-stats" title="Go to Source">
-      <img align="right" width=390 src="https://github-readme-stats.vercel.app/api?username=tasneemhesham&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
-    </a>
-  </div>
-  <br><br><br><br><br><br><br><br><br>
-  <div align=center>
-    <a href="https://github.com/anuraghazra/github-readme-stats">
-      <img height=200 align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tasneemhesham&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&langs_count=8&layout=compact&border_color=61dafb&hide_border=true" />
-    </a>
-  </div>
-  <br>
-
+<div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=tasneemhesham&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
-</p>
-
-<hr>
-
-<h2 align="center">👨‍💻 Repositories 👨‍💻</h2>
-<br>
-<h4 align="center">
-  <a href="https://github.com/tasneemhesham?tab=repositories" title="Show Repositories">🔎 Show More 🔍</a>
-</h4>
+</div>
