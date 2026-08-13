@@ -1,109 +1,85 @@
+# Tasneem Hesham | Data & Business Intelligence Analyst
+
 <div align="center">
-
-  <img align="right" width="120" src="https://visitor-badge.laobi.icu/badge?page_id=tasneemhesham.tasneemhesham&left_color=gray&right_color=61dafb">
-
-  <h1>
-    <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com/?lines=Hello,+I'm+Tasneem+Hesham!+👋;Data+Analyst+%26+BI+Developer...;Problem+Solver+%26+Continuous+Learner!&center=true&size=28&theme=react&color=61DAFB">
-    </a>
-  </h1>
-
-  <p align="center">
-    <b>Data Analyst | Business Intelligence Developer | Senior IT Student</b>
-  </p>
-
-  <p align="center">
-    <a href="https://www.linkedin.com/in/tasneem-hesham-113256289" target="_blank">
-      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-    </a>
-    <a href="mailto:thesham177@gmail.com">
-      <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-    </a>
-  </p>
-
+  <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/NTI%20Intern-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
 </div>
 
 ---
 
-## 📌 About Me
-
-* 📊 **Focus & Expertise:** Dedicated Data Analyst passionate about transforming raw, complex datasets into meaningful insights and actionable business decisions.
-* 🎓 **Education:** Final-year student in the **Information Technology & Management** department at Port Said University.
-* 💡 **Core Strengths:** Data Cleaning, Exploratory Data Analysis (EDA), Data Modeling, Interactive Dashboard Creation, and Problem Solving.
-* 🌐 **Languages:** Arabic (Native) | English (Intermediate).
+<p align="center">
+  <img src="https://img.shields.io/badge/POWER_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI Badge" />
+  <img src="https://img.shields.io/badge/TABLEAU-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau Badge" />
+  <img src="https://img.shields.io/badge/SQL_SERVER-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server Badge" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Badge" />
+  <img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel Badge" />
+</p>
 
 ---
 
-## 🛠️ Tech Stack & Tools
+## 📊 Overview
 
 <div align="center">
-
-  <!-- BI & Visualization -->
-  <img src="https://img.shields.io/badge/Power_BI-F2C94C?style=for-the-badge&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white" />
-  <br>
-
-  <!-- Database & Querying -->
-  <img src="https://img.shields.io/badge/SQL_Server-CC292B?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
-  <br>
-
-  <!-- Programming & Analytics -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <br>
-
-  <!-- Web Basics -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
+  <h3>Transforming Raw Data into Actionable Insights.</h3>
+  <p>Dedicated Data Analyst with a strong focus on Business Intelligence (BI) development. Proficient in crafting interactive dashboards, implementing data modeling techniques, and performing comprehensive data cleaning and analysis to drive data-driven decision-making. Senior Information Technology student with practical experience from training and competitive programming.</p>
 </div>
 
 ---
 
-## 🌟 Experience & Community Involvement
-
-* 🏛️ **National Telecommunication Institute (NTI):** Completed Data Analyst Training (Data Cleaning, Advanced SQL, BI Dashboards).
-* 🤝 **ICPC PSU (Operations Team):** Active Volunteer assisting in organizing competitive programming contests and logistics.
-* 📢 **GDG DevFest:** Event Organizer, contributing to technical event management and participant support.
-* 💖 **For Our Children Initiative:** Core Team Member (200+ Volunteer Hours) supporting community development and leadership.
-* 🏆 **Q-ECPC Contestant:** Participated in the Q-ECPC Programming Contest, solving complex algorithmic challenges under time constraints.
-
----
-
-## 📂 Featured Projects
-
-<!-- SECTION TO BE CUSTOMIZED LATER -->
-
-> <i>Below is a curated list of my top Data Analysis and Business Intelligence projects. (Click on the project title to visit the repository).</i>
-
-### 1. 🛢️ FullTank - Predictive Analytics System
-* **Tech Stack:** `Python` | `Pandas` | `Data Modeling`
-* **Description:** Analytics system designed for fuel station operations to predict and optimize data trends.
-* 🔗 [View Repository](#)
-
-### 2. 🛒 Walmart Product Reviews Analytics Dashboard
-* **Tech Stack:** `Power BI` | `DAX` | `Data Cleaning`
-* **Description:** Dynamic multi-page BI dashboard evaluating customer feedback, sentiment trends, and store ratings.
-* 🔗 [View Repository](#)
-
-### 3. 🚴 AdventureWorks Financial & Operational Dashboard
-* **Tech Stack:** `Excel` | `Data Analysis` | `Pivot Tables`
-* **Description:** Comprehensive Excel dashboard tracking operational metrics, financial KPIs, and sales trends.
-* 🔗 [View Repository](#)
-
----
-
-## ⚡ GitHub Statistics
+## 🌟 Professional Development & Impact
 
 <div align="center">
+  <table width="100%">
+    <tr>
+      <td width="33%">
+        <h3>👨‍🎓 Data Training</h3>
+        Completed advanced Data Analyst training at <b>NTI (National Telecommunication Institute)</b>, gaining skills in Advanced SQL, BI Tools, and data cleaning methodologies.
+      </td>
+      <td width="33%">
+        <h3>🤝 Volunteerism</h3>
+        Active <b>Operations Team Member at ICPC PSU</b>, organizing programming contests and logistics. Core Team Member at <b>Alashan Weladna</b> (200+ hours). 
+      </td>
+      <td width="33%">
+        <h3>🏆 Tech Events</h3>
+        Organizer for <b>GDG DevFest</b>, managing technical event logistics. Participated in **Q-ECPC Programming Contest**.
+      </td>
+    </tr>
+  </table>
+</div>
+
+---
+
+## 📂 Featured Portfolio Projects
+
+> [Click here to see all repositories](#)
+
+| Project | Tools | Insights |
+| :--- | :--- | :--- |
+| **🛢️ FullTank - Operational Analytics** | `Python` `Pandas` `Modeling` | Analytics system to optimize fuel station operations by predicting demand trends. |
+| **🛒 Walmart Sentiment Dashboard** | `Power BI` `DAX` `Data Cleaning` | Multipage dashboard analyzing customer feedback, store performance, and sentiment trends. |
+| **🚴 AdventureWorks Financial Report** | `Excel` `Power Pivot` `DAX` | Excel-based financial and operational dashboard tracking KPIs and sales performance. |
+
+---
+
+## 📈 Data Insights & Community
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=tasneemhesham&theme=react-dark&bg_color=1F2937&hide_border=true"/>
+  <br />
   <img width="48%" src="https://streak-stats.demolab.com/?user=tasneemhesham&theme=react&border=61dafb&hide_border=true" />
   <img width="48%" src="https://github-readme-stats.vercel.app/api?username=tasneemhesham&show_icons=true&theme=react&border_color=61dafb&hide_border=true" />
 </div>
 
-<br>
+---
+
+## 🧰 Technical & Personal Tools
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=tasneemhesham&theme=react-dark&bg_color=20232a&hide_border=true" width="100%"/>
-</div>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <br>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" />
+}
